@@ -1,0 +1,2 @@
+# 6/2/2015
+* Added Hawkeye (VI), Rising Sun (VI), Mystery Veil (VI), Bright Armguard (X), Knight's Armor (I), Wizard Armlet (X), Gold Bangle (XIII), Silver Bangle (XIII), Healer's Staff (XIII), Power Glove (XIII), Nodachi (X), Blitz Sword (VIII), Defender (I), Warrior's Sword (X), Wing Sword (II), Thunder Blade (VI), Mesmerize Blade (VIII)
