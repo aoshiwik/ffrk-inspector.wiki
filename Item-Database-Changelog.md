@@ -1,3 +1,8 @@
+# 6/9/2015
+
+## Added
+* **Tidus event** - Monk Robe (X), Brotherhood (X), Soldier's Sabre (X), Emerald Bracer (X), Emerald Shield (X), Heat Lance (X)
+
 # 6/2/2015
 
 ## Added 
