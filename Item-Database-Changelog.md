@@ -2,10 +2,9 @@
 
 ## Added
 * **Soul Break Celebration Phase 1 event** - Behemoth Knife (Core), Heavy Lance (V), Dark Helm (IV)
-* **Lenna event** - Fire Ring (VII)
+* **Lenna event** - Fire Ring (VII), Angel Ring (V)
 * **Rinoa event** - Ice Ring (VII)
 * **Celes event** - Barrier Ring (VI)
-* **??** - Angel Ring (V)
 * **Vanille event** - Durable Power Wrist (XIII)
 
 # 6/9/2015
