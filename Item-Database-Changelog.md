@@ -1,3 +1,9 @@
+# 6/15/2015
+
+## Added
+* **Soul Break Celebration Phase 2 event** - Gaia Blade (II), Murasame (VII), Kaiser Shield (XII)
+* **Soul Break Celebration Phase 3 event** - Sun Blade (I), Tyrfing (III), Gold Armlet (VII), FUll Metal Staff (VII)
+* **Vivi / Garnet event** - Mage Masher (IX), Diamond Sword (IX), Oak Staff (IX), Storm Staff (IX), Adamant Vest (IX), Black Robe (IX), White Robe (IX),
 # 6/11/2015
 
 ## Added
